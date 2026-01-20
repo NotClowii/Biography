@@ -1,0 +1,44 @@
+body {
+  background-color: #fce1ea;
+  margin: 0;
+}
+
+.profile-pic{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;   
+}
+
+.Name{
+  background-attachment: fixed;
+  border: #ff6395 2px;
+  text-align: center;
+}
+
+h1 {
+  background-color: #f6a6bf;
+}
+
+h3 {
+  margin: 0;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+
+.name{
+  font-style: italic;
+  color: #ff6395;
+  font-size: 20px;
+}
+
+.education {
+  text-align: left;
+  margin: 0;
+}
+
+.hobbies {
+  text-align: left;
+  margin: 0;
+}
+
